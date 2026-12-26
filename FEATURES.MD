@@ -483,7 +483,7 @@ Open **System settings → HMI+ → Customization → Skin resources**. Use **Se
 
 ## Supported languages
 
-HMI+ uses the language selected in **System settings → Language**. HMI+ supports **12 languages** — Croatian, Danish, Dutch, English, French, German, Italian, Polish, Portuguese, Romanian, Russian and Spanish.
+HMI+ uses the language selected in **System settings → Language**. HMI+ supports **13 languages** — Bulgarian, Croatian, Danish, Dutch, English, French, German, Italian, Polish, Portuguese, Romanian, Russian and Spanish.
 
 If a translation is unavailable, HMI+ displays the text in English.
 

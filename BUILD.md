@@ -62,7 +62,7 @@ The output in `$WORK/classes` contains compiled classes only. Keep the module re
 
 ## Check translations
 
-Run this from the checkout root after changing labels. The five localized modules each require 12 UTF-8 catalogues. Match English keys and numbered placeholders in every language, including Danish and Russian.
+Run this from the checkout root after changing labels. The five localized modules each require 13 UTF-8 catalogues. Match English keys and numbered placeholders in every language, including Bulgarian, Danish and Russian.
 
 ```sh
 PYTHONPATH="$PWD/Tools/hmi-oncar" python3 -B - <<'PY'
